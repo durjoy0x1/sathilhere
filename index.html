@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khela Store — Top Up &amp; Play On</title>
+
+  <!-- Fonts -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/800.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/bebas-neue@5/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hind-siliguri@5/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/hind-siliguri@5/600.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <svg class="logo__icon" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+        <span>Khela Store</span>
+      </a>
+
+      <form class="search" id="searchForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" placeholder="গেম খুঁজুন..." autocomplete="off" />
+      </form>
+
+      <button class="btn btn--outline" id="loginBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        <span id="loginText">লগইন</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ================= HERO SLIDER ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__track" id="heroTrack">
+        <div class="hero__slide">
+          <img src="images/demo.jpg" alt="Banner" />
+          <div class="hero__left"><strong>24/7</strong><span>Automatic<br />Delivery</span></div>
+          <div class="hero__right"><span>Instant</span><strong>TOPUP</strong></div>
+        </div>
+        <div class="hero__slide">
+          <img src="images/demo.jpg" alt="Banner" />
+          <div class="hero__left"><strong>BEST</strong><span>Price in<br />Bangladesh</span></div>
+          <div class="hero__right"><span>Gift</span><strong>CARDS</strong></div>
+        </div>
+        <div class="hero__slide">
+          <img src="images/demo.jpg" alt="Banner" />
+          <div class="hero__left"><strong>100%</strong><span>Safe &amp;<br />Secure</span></div>
+          <div class="hero__right"><span>Premium</span><strong>SUBS</strong></div>
+        </div>
+      </div>
+      <div class="hero__dots" id="heroDots"></div>
+    </section>
+
+    <!-- ================= PRODUCT SECTIONS (rendered by JS) ================= -->
+    <div id="catalog"></div>
+    <p class="no-results" id="noResults" hidden>কোনো প্রোডাক্ট পাওয়া যায়নি 😕</p>
+
+    <!-- ================= ORDERS + HELP ================= -->
+    <section class="info-grid">
+      <div class="panel">
+        <h3 class="panel__title">Latest Orders</h3>
+        <p class="panel__sub">Recently completed orders</p>
+        <span class="divider"></span>
+        <ul class="orders" id="ordersList"></ul>
+      </div>
+
+      <div class="panel">
+        <h3 class="panel__title">Need Help?</h3>
+        <p class="panel__sub bn">যেকোনো সমস্যায় যোগাযোগ করুন</p>
+        <span class="divider"></span>
+        <ul class="help">
+          <li><a href="https://wa.me/" target="_blank" rel="noopener">
+            <span class="help__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <span class="help__text"><b>WhatsApp</b><small>24/7 Support</small></span>
+            <span class="chev">›</span></a></li>
+          <li><a href="https://t.me/" target="_blank" rel="noopener">
+            <span class="help__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg></span>
+            <span class="help__text"><b>Telegram</b><small>Quick Response</small></span>
+            <span class="chev">›</span></a></li>
+          <li><a href="https://m.me/" target="_blank" rel="noopener">
+            <span class="help__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.7A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+            <span class="help__text"><b>Facebook</b><small>Messenger</small></span>
+            <span class="chev">›</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= APP BANNER ================= -->
+    <button class="app-banner" id="appBanner">
+      <span class="app-banner__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+      <span class="app-banner__text bn"><b>আমাদের App ইন্সটল করুন</b><small>দ্রুত অ্যাক্সেস — হোম স্ক্রিন থেকে এক ক্লিকে টপ-আপ</small></span>
+      <span class="chev">›</span>
+    </button>
+
+    <!-- ================= WHY US ================= -->
+    <section class="why">
+      <h2 class="why__title">Why Top Up on Khela Store?</h2>
+      <p class="why__sub">Thousands of gamers trust us every day for fast, safe, and affordable game top-ups.</p>
+      <span class="divider"></span>
+      <div class="why__grid" id="whyGrid"></div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo">
+        <svg class="logo__icon" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+        <span>Khela Store</span>
+      </a>
+      <p class="footer__tag">Top Up &amp; Play On</p>
+      <nav class="footer__links">
+        <a href="#">About Us</a><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a><a href="#">Refund Policy</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+        <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg></a>
+      </div>
+      <div class="pay">
+        <span class="pay__item pay--bkash">bKash</span>
+        <span class="pay__item pay--nagad">Nagad</span>
+        <span class="pay__item pay--rocket">Rocket</span>
+        <span class="pay__item pay--upay">Upay</span>
+      </div>
+      <p class="footer__small">Secure payments via KhPay</p>
+      <p class="footer__small">© <span id="year"></span> Khela Store. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING SUPPORT ================= -->
+  <button class="support-fab" id="supportFab" aria-label="Support">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="5" height="7" rx="2"/><rect x="17" y="14" width="5" height="7" rx="2"/></svg>
+  </button>
+  <div class="support-menu" id="supportMenu" hidden>
+    <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://m.me/" target="_blank" rel="noopener">Messenger</a>
+  </div>
+
+  <!-- ================= INSTALL BAR ================= -->
+  <div class="install-bar" id="installBar">
+    <span class="install-bar__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></span>
+    <span class="install-bar__text"><b>Install Khela Store App</b><small>Faster access, works offline</small></span>
+    <button class="btn btn--red btn--sm" id="installBtn">Install</button>
+    <button class="install-bar__close" id="installClose" aria-label="Close">✕</button>
+  </div>
+
+  <!-- ================= PRODUCT MODAL ================= -->
+  <div class="modal" id="productModal" hidden>
+    <div class="modal__box modal__box--wide">
+      <button class="modal__close" data-close>✕</button>
+      <div class="product">
+        <div class="product__media" id="pmMedia"></div>
+        <form class="product__body" id="orderForm">
+          <h3 class="product__title" id="pmTitle"></h3>
+          <p class="product__step">১. প্যাকেজ সিলেক্ট করুন</p>
+          <div class="packages" id="pmPackages"></div>
+
+          <p class="product__step">২. অ্যাকাউন্ট তথ্য</p>
+          <input class="input" id="pmAccount" required />
+
+          <p class="product__step">৩. পেমেন্ট মেথড</p>
+          <div class="methods" id="pmMethods"></div>
+
+          <div class="product__total">
+            <span>মোট</span><strong id="pmTotal">৳0</strong>
+          </div>
+          <button type="submit" class="btn btn--red btn--block">Buy Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= LOGIN MODAL ================= -->
+  <div class="modal" id="loginModal" hidden>
+    <div class="modal__box">
+      <button class="modal__close" data-close>✕</button>
+      <h3 class="modal__title">লগইন করুন</h3>
+      <p class="panel__sub">আপনার অ্যাকাউন্টে প্রবেশ করুন</p>
+      <form id="loginForm" class="form">
+        <input class="input" id="loginName" placeholder="নাম / ইমেইল" required />
+        <input class="input" type="password" placeholder="পাসওয়ার্ড" minlength="4" required />
+        <button class="btn btn--red btn--block" type="submit">লগইন</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= TOAST ================= -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
